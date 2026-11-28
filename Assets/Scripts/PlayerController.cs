@@ -1,5 +1,7 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class PlayerController : MonoBehaviour
@@ -24,6 +26,7 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
+        if (!GameManager.instance.inGame) return;
         if (IsGrounded() && Time.time >= timestamp)
         {
             if (jumped || doubleJumped)
@@ -65,5 +68,19 @@ public class PlayerController : MonoBehaviour
             whatIsGround
         );
         return hit.collider != null;
+    }
+
+    void PlayerDeath()
+    {
+        GetComponent<Rigidbody2D>().constraints = RigidbodyConstraints2D.FreezeAll;
+        GameManager.instance.GameOver();
+    }  
+
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Obstacle"))
+        {
+            PlayerDeath();
+        }
     }
 }

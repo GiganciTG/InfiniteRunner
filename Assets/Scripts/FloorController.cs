@@ -9,6 +9,7 @@ public class FloorController : MonoBehaviour
 
     void FixedUpdate()
     {
+        if (!GameManager.instance.inGame) return;
         floorTile1.transform.position -= new Vector3(
             GameManager.instance.worldScrollingSpeed, 
             0f, 
