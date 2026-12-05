@@ -579,8 +579,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 2088041411
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_Sprite: {fileID: 7482667652216324306, guid: b729f0e0deba81a42b9ea15370e5b447, type: 3}
   m_Color: {r: 0, g: 0.46226418, b: 0.025650056, a: 1}
@@ -621,9 +621,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   jumpForce: 7
-  lifingForce: 250
-  jumped: 0
-  doubleJumped: 0
+  liftingForce: 15
   whatIsGround:
     serializedVersion: 2
     m_Bits: 256
@@ -664,7 +662,7 @@ MonoBehaviour:
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeIntensityEnabled: 0
-  m_ApplyToSortingLayers: 00000000
+  m_ApplyToSortingLayers: 00000000ddd9c3d6bfafd54fc3fb747cc18406d1
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0

@@ -39,6 +39,18 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Background
+    uniqueID: 3603159517
+    locked: 0
+  - name: Pickups
+    uniqueID: 1339404223
+    locked: 0
+  - name: Player
+    uniqueID: 2088041411
+    locked: 0
+  - name: Obstacles
+    uniqueID: 3506865345
+    locked: 0
   - name: Default
     uniqueID: 0
     locked: 0
