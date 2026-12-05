@@ -51,7 +51,7 @@ public class PlayerController : MonoBehaviour
             }
         }
 
-        if (Input.GetMouseButton(0) && rb.velocity.y <= 0)
+        if (Input.GetMouseButtonDown(0) && rb.velocity.y <= 0)
         {
             rb.AddForce(new Vector2(0f, lifingForce * Time.deltaTime));
         }
