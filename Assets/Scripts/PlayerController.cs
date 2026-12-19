@@ -17,7 +17,7 @@ public class PlayerController : MonoBehaviour
         rb = gameObject.GetComponent<Rigidbody2D>();
         boxCollider2D = GetComponent<BoxCollider2D>();
     }
-    // Co klatkê
+    // Co klatkï¿½
     void Update()
     {
         if (!GameManager.instance.inGame) return;
@@ -67,6 +67,11 @@ public class PlayerController : MonoBehaviour
         if (other.CompareTag("Obstacle"))
         {
             PlayerDeath();
+        }
+        else if (other.CompareTag("Coin"))
+        {
+            GameManager.instance.CoinCollected();
+            Destroy(other.gameObject);
         }
     }
 
