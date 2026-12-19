@@ -40,16 +40,16 @@ TagManager:
   - 
   m_SortingLayers:
   - name: Background
-    uniqueID: 3603159517
+    uniqueID: 2173060147
     locked: 0
   - name: Pickups
-    uniqueID: 1339404223
+    uniqueID: 695682335
     locked: 0
   - name: Player
-    uniqueID: 2088041411
+    uniqueID: 1461403579
     locked: 0
   - name: Obstacles
-    uniqueID: 3506865345
+    uniqueID: 2431639607
     locked: 0
   - name: Default
     uniqueID: 0
